@@ -2,7 +2,7 @@
 
 The **OpenUrine Dataset** is a comprehensive collection of urinary sediment microscopy images designed for automated detection and classification using deep learning techniques. This is the first publicly available dataset dedicated to urinary particle detection.
 
-## Dataset Composition
+## 📋 Dataset Specification
 
 The OpenUrine dataset comprises **6,430 high-resolution microscopic images** from multiple clinical laboratories:
 
@@ -29,14 +29,6 @@ This dataset supports the development and validation of deep learning models for
 
 ---
 
-## 📥 How to Access
-
-To request access to the OpenUrine dataset, please complete the following form:
-
-**🔗 [Access Request Form via Google Forms](https://forms.gle/JKgV63B6hdr5XjD29)**
-
----
-
 ## 🔬 Dataset Features
 
 - **High clinical diversity:** Images collected from multiple laboratories using various microscope models and smartphone cameras
@@ -45,11 +37,9 @@ To request access to the OpenUrine dataset, please complete the following form:
 - **Patient-level partitioning:** Ensures realistic model evaluation and prevents data leakage
 - **Ethical compliance:** Approved by the Ethics Committee of Shahid Beheshti University of Medical Sciences (Approval Code: IR.SBMU.MSP.REC.1403.318)
 
----
+![Annotated urinary sediment microscopy examples](images/sample.png)
 
-## 🏥 Ethical Considerations
-
-This study was reviewed and approved by the Ethics Committee of Shahid Beheshti University of Medical Sciences (approval code: **IR.SBMU.MSP.REC.1403.318**). All participants provided written informed consent prior to participation. No patient metadata was collected; all samples are fully anonymized and referenced only by randomly assigned identification codes.
+*Examples of urinary sediment images with particle bounding-box annotations from the study.*
 
 ---
 
@@ -63,7 +53,7 @@ This study was reviewed and approved by the Ethics Committee of Shahid Beheshti 
 
 The local dataset contains the labeled subset: 790 images (475 JPG, 306 PNG, and 9 JPEG) and 790 corresponding annotation files. The annotation files contain 31,285 entries. The 5,640 unlabeled images described above are not present in this copy.
 
-## Dataset Structure
+### Dataset Structure
 
 ```text
 OpenUrine/
@@ -76,9 +66,25 @@ OpenUrine/
 
 Image and annotation files share the same base name. Each annotation line contains a class index followed by normalized bounding-box coordinates in YOLO format.
 
-## Study Evaluation
+### Study Evaluation
 
 The paper describes an 80:20 patient-level train/test split and five-fold cross-validation. Its proposed detector uses self-supervised reconstruction pretraining, six detection heads, and tiled inference. The local labeled copy is not organized into the paper's train/test splits.
+
+## 💻 Code & Resources
+
+Sample codes, experimental results, and pre-trained models are described as available in this repository:
+
+**🔗 [OpenUrine repository](https://github.com/alikarimi120/OpenUrine)**
+
+### 📥 How to Access
+
+To request access to the OpenUrine dataset, please complete the following form:
+
+**🔗 [Access Request Form via Google Forms](https://forms.gle/JKgV63B6hdr5XjD29)**
+
+## 🏥 Ethical Considerations
+
+This study was reviewed and approved by the Ethics Committee of Shahid Beheshti University of Medical Sciences (approval code: **IR.SBMU.MSP.REC.1403.318**). All participants provided written informed consent prior to participation. No patient metadata was collected; all samples are fully anonymized and referenced only by randomly assigned identification codes.
 
 ---
 
@@ -101,13 +107,13 @@ By submitting the access request form, you agree to:
 
 ## 📧 Official Contact
 
-For questions, technical support, or collaboration inquiries, please contact:
-
 **Ali Karimi**
 
-Email: aliiikarimi@ut.ac.ir  
-School of Electrical and Computer Engineering  
-University of Tehran, Tehran, Iran
+School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
+
+- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
+- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
+- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
 
 **Corresponding Authors:**
 - **Dr. Majid Sirati-Sabet:** sirati@sbmu.ac.ir (Department of Clinical Biochemistry, Shahid Beheshti University of Medical Sciences)
@@ -115,15 +121,7 @@ University of Tehran, Tehran, Iran
 
 ---
 
-## 💻 Code & Resources
-
-Sample codes, experimental results, and pre-trained models are available in this repository:
-
-**🔗 [https://github.com/alikarimi120/OpenUrine](https://github.com/alikarimi120/OpenUrine)**
-
----
-
-## Citation
+## 📚 Citation
 
 If you use the OpenUrine dataset in your research, please cite:
 ```bibtex
@@ -139,16 +137,6 @@ If you use the OpenUrine dataset in your research, please cite:
 }
 ```
 
-## Contact
-
-**Ali Karimi**
-
-School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
-
-- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
-- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
-- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
-
-## License
+## 📄 License
 
 Academic use is permitted. For commercial use, please contact us for permission.
