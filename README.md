@@ -61,6 +61,25 @@ This study was reviewed and approved by the Ethics Committee of Shahid Beheshti 
 | Unlabeled Data   | 5,640  | ---            |
 | **Total**        | **6,430** | **31,285**  |
 
+The local dataset contains the labeled subset: 790 images (475 JPG, 306 PNG, and 9 JPEG) and 790 corresponding annotation files. The annotation files contain 31,285 entries. The 5,640 unlabeled images described above are not present in this copy.
+
+## Dataset Structure
+
+```text
+OpenUrine/
+├── data.yaml               # 39 class names
+└── Data/
+    ├── <image_id>.jpg      # Images may also use .jpeg or .png
+    ├── <image_id>.txt      # Corresponding bounding-box annotations
+    └── ...
+```
+
+Image and annotation files share the same base name. Each annotation line contains a class index followed by normalized bounding-box coordinates in YOLO format.
+
+## Study Evaluation
+
+The paper describes an 80:20 patient-level train/test split and five-fold cross-validation. Its proposed detector uses self-supervised reconstruction pretraining, six detection heads, and tiled inference. The local labeled copy is not organized into the paper's train/test splits.
+
 ---
 
 
@@ -84,7 +103,8 @@ By submitting the access request form, you agree to:
 
 For questions, technical support, or collaboration inquiries, please contact:
 
-**Ali Karimi**  
+**Ali Karimi**
+
 Email: aliiikarimi@ut.ac.ir  
 School of Electrical and Computer Engineering  
 University of Tehran, Tehran, Iran
@@ -103,7 +123,7 @@ Sample codes, experimental results, and pre-trained models are available in this
 
 ---
 
-## 📖 Citation
+## Citation
 
 If you use the OpenUrine dataset in your research, please cite:
 ```bibtex
@@ -115,6 +135,20 @@ If you use the OpenUrine dataset in your research, please cite:
   number={1},
   pages={41347},
   year={2025},
-  publisher={Nature Publishing Group UK London}
+  publisher={Nature Publishing Group UK, London}
 }
 ```
+
+## Contact
+
+**Ali Karimi**
+
+School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
+
+- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
+- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
+- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
+
+## License
+
+Academic use is permitted. For commercial use, please contact us for permission.
