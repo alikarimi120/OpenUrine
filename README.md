@@ -19,9 +19,10 @@ The **OpenUrine Dataset** is a comprehensive collection of urinary sediment micr
 - **Particle diversity:** Categories include cells, casts, crystals, microorganisms, and artifacts
 - **Unlabeled data:** Additional microscopy images support self-supervised learning
 
-<img src="images/sample.png" alt="Annotated urinary sediment microscopy examples" width="600">
-
-*Examples of urinary sediment images with particle bounding-box annotations from the study.*
+<p align="center">
+  <img src="images/sample.png" alt="Annotated urinary sediment microscopy examples" width="600"><br>
+  <em>Examples of urinary sediment images with particle bounding-box annotations from the study.</em>
+</p>
 
 ---
 
