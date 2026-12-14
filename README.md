@@ -4,28 +4,10 @@ The **OpenUrine Dataset** is a comprehensive collection of urinary sediment micr
 
 ## 📋 Dataset Specification
 
-The OpenUrine dataset comprises **6,430 high-resolution microscopic images** from multiple clinical laboratories:
-
-- **790 labeled images** with expert annotations containing **31,285 bounding boxes** across **39 distinct particle categories**
-- **5,640 unlabeled images** for self-supervised learning applications
-
-### Particle Categories Include:
-
-**Cells:** RBC, WBC, Epithelial cells (Squamous, Transitional, Renal), WBC Clumps, RBC Clumps, Lipid Casts
-
-**Casts:** Hyaline, Granular, Waxy, Cellular (RBC, WBC), Broad, Fatty
-
-**Crystals:** Calcium Oxalate, Triple Phosphate, Uric Acid, Amorphous, Cystine, Tyrosine, Leucine, Cholesterol, Bilirubin, and more
-
-**Microorganisms:** Bacteria, Yeast, Fungal Hyphae, Parasites (*Trichomonas vaginalis*, *Schistosoma haematobium*, *Enterobius vermicularis*)
-
-**Others:** Sperm, Mucus, Fat Droplets, Oval Fat Bodies
-
-**Artifacts:** Foreign substances and imaging errors
-
-This dataset supports the development and validation of deep learning models for comprehensive automated urinalysis, as described in the study:
-
-**"A Multi-Head YOLOv12 with Self-Supervised Pretraining for Urinary Sediment Particle Detection"**
+- **Task:** Detection and classification of urinary sediment particles
+- **Imaging modality:** Urinary sediment microscopy
+- **Annotations:** Bounding boxes in YOLO format, with class names in `data.yaml`
+- **Image formats:** JPG, JPEG, and PNG
 
 ---
 
@@ -34,10 +16,10 @@ This dataset supports the development and validation of deep learning models for
 - **High clinical diversity:** Images collected from multiple laboratories using various microscope models and smartphone cameras
 - **Expert validation:** All annotations performed independently by two experienced clinical biochemistry experts
 - **Comprehensive coverage:** 39 particle categories representing the full spectrum of clinical urinalysis
-- **Patient-level partitioning:** Ensures realistic model evaluation and prevents data leakage
-- **Ethical compliance:** Approved by the Ethics Committee of Shahid Beheshti University of Medical Sciences (Approval Code: IR.SBMU.MSP.REC.1403.318)
+- **Particle diversity:** Categories include cells, casts, crystals, microorganisms, and artifacts
+- **Unlabeled data:** Additional microscopy images support self-supervised learning
 
-![Annotated urinary sediment microscopy examples](images/sample.png)
+<img src="images/sample.png" alt="Annotated urinary sediment microscopy examples" width="600">
 
 *Examples of urinary sediment images with particle bounding-box annotations from the study.*
 
@@ -53,7 +35,7 @@ This dataset supports the development and validation of deep learning models for
 
 The local dataset contains the labeled subset: 790 images (475 JPG, 306 PNG, and 9 JPEG) and 790 corresponding annotation files. The annotation files contain 31,285 entries. The 5,640 unlabeled images described above are not present in this copy.
 
-### Dataset Structure
+## 🗂️ Dataset Structure
 
 ```text
 OpenUrine/
@@ -64,17 +46,13 @@ OpenUrine/
     └── ...
 ```
 
-Image and annotation files share the same base name. Each annotation line contains a class index followed by normalized bounding-box coordinates in YOLO format.
-
-### Study Evaluation
-
-The paper describes an 80:20 patient-level train/test split and five-fold cross-validation. Its proposed detector uses self-supervised reconstruction pretraining, six detection heads, and tiled inference. The local labeled copy is not organized into the paper's train/test splits.
-
 ## 💻 Code & Resources
 
 Sample codes, experimental results, and pre-trained models are described as available in this repository:
 
 **🔗 [OpenUrine repository](https://github.com/alikarimi120/OpenUrine)**
+
+The paper describes an 80:20 patient-level train/test split and five-fold cross-validation. Its proposed detector uses self-supervised reconstruction pretraining, six detection heads, and tiled inference. The local labeled copy is not organized into the paper's train/test splits.
 
 ## 📥 How to Access
 
@@ -115,9 +93,11 @@ School of Electrical and Computer Engineering, College of Engineering, Universit
 - 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
 - 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
 
-**Corresponding Authors:**
-- **Dr. Majid Sirati-Sabet:** sirati@sbmu.ac.ir (Department of Clinical Biochemistry, Shahid Beheshti University of Medical Sciences)
-- **Dr. Mohammad Ali Akhaee:** akhaee@ut.ac.ir (School of Electrical and Computer Engineering, University of Tehran)
+**Mehdi Alizadeh**
+
+Department of Clinical Biochemistry, School of Medicine, Shahid Beheshti University of Medical Sciences, Tehran, Iran
+
+- 📧 **Email:** [mehdialz99@gmail.com](mailto:mehdialz99@gmail.com)
 
 ---
 
